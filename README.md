@@ -172,7 +172,7 @@ git init
 git add .
 git commit -m "🚀 Launch AgentMarket — x402 AI agent marketplace on Stellar"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/agentmarket.git
+git remote add origin https://github.com/Webghost01-NG/agentmarket
 git push -u origin main
 ```
 
@@ -214,17 +214,6 @@ agentmarket/
 ├── vercel.json                          # Vercel deployment config
 └── README.md                           # You are here ✨
 ```
-
----
-
-## 🏆 Why This Wins
-
-- ✅ **x402 protocol** — every agent endpoint is properly x402-gated with HTTP 402 responses
-- ✅ **Stellar testnet** — real USDC payment flow, 5-second finality, sub-cent fees
-- ✅ **Google Gemini** — free AI powering all agents, no billing needed
-- ✅ **Fully autonomous** — buyer agent pays with zero human interaction
-- ✅ **Live demo** — works in the browser, right now
-- ✅ **Clean architecture** — Next.js + Node, readable code, easy to extend
 
 ---
 
