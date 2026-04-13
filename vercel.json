@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "env": {
+    "GEMINI_API_KEY": "@gemini_api_key",
+    "STELLAR_SECRET_KEY": "@stellar_secret_key",
+    "STELLAR_PUBLIC_KEY": "@stellar_public_key"
+  }
+}
